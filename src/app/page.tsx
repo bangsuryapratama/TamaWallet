@@ -126,16 +126,11 @@ export default function LandingPage() {
       </header>
 
       <main className="relative z-10 flex-1">
-        {/* Hero Section */}
-        <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-14 lg:pt-16 lg:pb-20">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+        {/* Hero Section - 1 Page */}
+        <section className="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-0 lg:min-h-[calc(100svh-4rem)] flex items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center w-full">
             {/* Left Copy */}
             <div className="lg:col-span-5 space-y-6 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#E5F2EA] border border-[#CBE5D5] text-[#11382B] text-xs font-semibold">
-                <span className="h-2 w-2 rounded-full bg-emerald-500" />
-                Gratis selamanya
-              </div>
-
               <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-extrabold tracking-tight text-zinc-950 leading-[1.12]">
                 Keuangan lebih jelas.
                 <br />
@@ -421,18 +416,19 @@ export default function LandingPage() {
           </div>
         </section>
 
-        {/* Fitur Unggulan Section */}
+        {/* Fitur Unggulan Section - 1 Page */}
         <section
           id="fitur"
-          className="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-16"
+          className="max-w-6xl mx-auto px-4 sm:px-6 py-16 lg:py-0 lg:min-h-screen flex flex-col justify-center"
         >
-          <div className="text-center max-w-xl mx-auto space-y-3 mb-10">
-            <span className="inline-block px-3 py-1 rounded-full bg-[#E5F2EA] text-[#11382B] text-xs font-semibold">
-              Fitur Unggulan
-            </span>
+          <div className="text-center max-w-xl mx-auto space-y-3 mb-12">
             <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-zinc-950">
               Semua yang kamu butuhkan untuk mengelola keuangan
             </h2>
+            <p className="text-sm text-zinc-500">
+              Dirancang ringkas agar kamu fokus pada keputusan finansial, bukan
+              rumitnya mencatat.
+            </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
@@ -458,19 +454,18 @@ export default function LandingPage() {
           </div>
         </section>
 
-        {/* 3 Detailed Feature Showcase Cards */}
+        {/* 3 Detailed Feature Showcase Cards - 1 Page */}
         <section
           id="keamanan"
-          className="max-w-6xl mx-auto px-4 sm:px-6 pb-14 lg:pb-20"
+          className="max-w-6xl mx-auto px-4 sm:px-6 py-16 lg:py-0 lg:min-h-screen flex flex-col justify-center"
         >
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             {/* Card 1: Transaksi */}
             <div className="rounded-2xl bg-white border border-zinc-200/80 p-6 flex flex-col justify-between gap-6">
               <div className="space-y-3">
-                <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#11382B]">
-                  <span className="h-2 w-2 rounded-full bg-emerald-500" />
+                <p className="text-xs font-bold uppercase tracking-wider text-[#11382B]">
                   Transaksi
-                </div>
+                </p>
                 <h3 className="text-lg font-extrabold text-zinc-950">
                   Catat transaksi dengan mudah
                 </h3>
@@ -523,10 +518,9 @@ export default function LandingPage() {
             {/* Card 2: Kantong */}
             <div className="rounded-2xl bg-white border border-zinc-200/80 p-6 flex flex-col justify-between gap-6">
               <div className="space-y-3">
-                <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#11382B]">
-                  <span className="h-2 w-2 rounded-full bg-emerald-500" />
+                <p className="text-xs font-bold uppercase tracking-wider text-[#11382B]">
                   Kantong
-                </div>
+                </p>
                 <h3 className="text-lg font-extrabold text-zinc-950">
                   Atur keuangan lebih terstruktur
                 </h3>
@@ -564,10 +558,9 @@ export default function LandingPage() {
             {/* Card 3: Goals */}
             <div className="rounded-2xl bg-white border border-zinc-200/80 p-6 flex flex-col justify-between gap-6">
               <div className="space-y-3">
-                <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#11382B]">
-                  <span className="h-2 w-2 rounded-full bg-emerald-500" />
+                <p className="text-xs font-bold uppercase tracking-wider text-[#11382B]">
                   Goals
-                </div>
+                </p>
                 <h3 className="text-lg font-extrabold text-zinc-950">
                   Capai tujuan finansialmu
                 </h3>
